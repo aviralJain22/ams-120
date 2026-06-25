@@ -106,7 +106,23 @@ export function openSecurePopup({ client, policy, actionType }) {
     .receipt-table td { padding: 8px 12px; border-bottom: 1px solid #f1f5f9; }
     .receipt-table .total-row td { background: #f8fafc; border-top: 2px solid #e2e8f0; }
 
-    /* Close button */
+    /* Payment section header row */
+    .payment-section-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; }
+    .payment-section-label { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; color: #7c3aed; display: flex; align-items: center; gap: 6px; flex: 1; }
+    .payment-section-label::after { content: ''; flex: 1; height: 1px; background: linear-gradient(to right, #7c3aed22, transparent); margin-right: 8px; }
+    .add-btn { flex-shrink: 0; background: #7c3aed; color: #fff; border: none; padding: 4px 12px; border-radius: 5px; font-size: 11px; font-weight: 700; cursor: pointer; letter-spacing: 0.3px; }
+    .add-btn:hover { background: #6d28d9; }
+
+    /* Extra payment rows */
+    #extra-payments { display: flex; flex-direction: column; gap: 8px; margin-top: 10px; }
+    .payment-row { display: flex; gap: 10px; align-items: center; }
+    .payment-row input { flex: 1; padding: 6px 10px; border: 1px solid #e2e8f0; border-radius: 6px; font-size: 13px; color: #1e293b; background: #f8fafc; outline: none; user-select: text; -webkit-user-select: text; }
+    .payment-row input:focus { border-color: #7c3aed; background: #fff; box-shadow: 0 0 0 2px #7c3aed22; }
+    .payment-row input::placeholder { color: #94a3b8; }
+    .payment-row .remove-btn { background: none; border: none; color: #94a3b8; font-size: 16px; cursor: pointer; padding: 2px 4px; line-height: 1; }
+    .payment-row .remove-btn:hover { color: #ef4444; }
+
+    /* Save button */
     .close-wrap { padding: 16px 24px; text-align: center; background: #f8fafc; border-radius: 0 0 8px 8px; }
     .close-btn { background: linear-gradient(135deg, #7c3aed, #0891b2); color: #fff; border: none; padding: 10px 36px; border-radius: 6px; font-size: 14px; font-weight: 700; cursor: pointer; letter-spacing: 0.5px; }
     .close-btn:hover { opacity: 0.9; }
@@ -153,7 +169,10 @@ export function openSecurePopup({ client, policy, actionType }) {
 
     <!-- Section 3: Payment Information -->
     <div class="section">
-      <div class="section-title">Payment Information</div>
+      <div class="payment-section-header">
+        <div class="payment-section-label">Payment Information</div>
+        <button class="add-btn" onclick="addPaymentRow()">+ Add</button>
+      </div>
       <div class="info-grid">
         <div class="info-item"><label>Payment Mode</label><span>${p.paymentInfo.mode}</span></div>
         <div class="info-item"><label>Premium Amount</label><span>&#8377;${p.premium.toLocaleString('en-IN')}</span></div>
@@ -161,6 +180,7 @@ export function openSecurePopup({ client, policy, actionType }) {
         <div class="info-item"><label>Last Payment Date</label><span>${p.paymentInfo.lastPaymentDate}</span></div>
         <div class="info-item"><label>Receipt Number</label><span>${p.paymentInfo.receiptNumber}</span></div>
       </div>
+      <div id="extra-payments"></div>
     </div>
 
     <!-- Section 4: Action Confirmation -->
@@ -173,13 +193,38 @@ export function openSecurePopup({ client, policy, actionType }) {
   </div>
 
   <div class="close-wrap">
-    <button class="close-btn" onclick="window.close()">Close Window</button>
+    <button class="close-btn" onclick="handleSave()">Save</button>
   </div>
 
   <div class="watermark">AMS360 Insurance Agency Portal &mdash; Confidential &mdash; Not for distribution</div>
 </div>
 
 <script>
+  // Save — log added rows then close
+  function handleSave() {
+    var rows = document.querySelectorAll('.payment-row');
+    rows.forEach(function(row) {
+      var inputs = row.querySelectorAll('input');
+      var label  = inputs[0] ? inputs[0].value.trim() : '';
+      var amount = inputs[1] ? inputs[1].value.trim() : '';
+      console.log('Information Added - ' + (label || '(no label)') + ' : ' + (amount || '(no amount)'));
+    });
+    window.close();
+  }
+
+  // Add new payment row
+  function addPaymentRow() {
+    var container = document.getElementById('extra-payments');
+    var row = document.createElement('div');
+    row.className = 'payment-row';
+    row.innerHTML =
+      '<input type="text" placeholder="Label (e.g. Late Fee)" />' +
+      '<input type="text" placeholder="Amount (e.g. 500)" />' +
+      '<button class="remove-btn" onclick="this.parentElement.remove()" title="Remove">&#215;</button>';
+    container.appendChild(row);
+    row.querySelector('input').focus();
+  }
+
   // Disable right-click
   document.addEventListener('contextmenu', function(e) { e.preventDefault(); });
 

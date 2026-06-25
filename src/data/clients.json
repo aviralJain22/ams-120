@@ -1,0 +1,312 @@
+{
+  "clients": [
+    {
+      "id": "CLT-001",
+      "name": "Raj Mehta",
+      "email": "raj.mehta@example.com",
+      "phone": "9876543210",
+      "address": {
+        "line1": "12, Sukhadia Circle",
+        "city": "Udaipur",
+        "state": "Rajasthan",
+        "zip": "313001"
+      },
+      "policies": [
+        {
+          "policyId": "POL-2024-001",
+          "policyNumber": "AUT-MH-2024-001",
+          "type": "Auto",
+          "carrier": "New India Assurance",
+          "effectiveDate": "2024-01-01",
+          "expiryDate": "2027-01-01",
+          "premium": 18500,
+          "status": "Active",
+          "paymentInfo": {
+            "mode": "Annual",
+            "amountPaid": 18500,
+            "lastPaymentDate": "2024-01-01",
+            "receiptNumber": "RCP-0091"
+          }
+        },
+        {
+          "policyId": "POL-2024-002",
+          "policyNumber": "HOM-RJ-2024-045",
+          "type": "Home",
+          "carrier": "HDFC ERGO",
+          "effectiveDate": "2024-03-15",
+          "expiryDate": "2026-07-10",
+          "premium": 9200,
+          "status": "Expiring Soon",
+          "paymentInfo": {
+            "mode": "Semi-Annual",
+            "amountPaid": 4600,
+            "lastPaymentDate": "2024-03-15",
+            "receiptNumber": "RCP-0145"
+          }
+        }
+      ]
+    },
+    {
+      "id": "CLT-002",
+      "name": "Priya Sharma",
+      "email": "priya.sharma@example.com",
+      "phone": "9123456780",
+      "address": {
+        "line1": "45, Fateh Sagar Road",
+        "city": "Udaipur",
+        "state": "Rajasthan",
+        "zip": "313004"
+      },
+      "policies": [
+        {
+          "policyId": "POL-2024-003",
+          "policyNumber": "COM-RJ-2024-012",
+          "type": "Commercial",
+          "carrier": "Bajaj Allianz",
+          "effectiveDate": "2024-06-01",
+          "expiryDate": "2026-07-05",
+          "premium": 45000,
+          "status": "Expiring Soon",
+          "paymentInfo": {
+            "mode": "Quarterly",
+            "amountPaid": 11250,
+            "lastPaymentDate": "2024-06-01",
+            "receiptNumber": "RCP-0210"
+          }
+        },
+        {
+          "policyId": "POL-2024-004",
+          "policyNumber": "HLT-RJ-2024-088",
+          "type": "Health",
+          "carrier": "Star Health",
+          "effectiveDate": "2025-01-01",
+          "expiryDate": "2027-01-01",
+          "premium": 22000,
+          "status": "Active",
+          "paymentInfo": {
+            "mode": "Annual",
+            "amountPaid": 22000,
+            "lastPaymentDate": "2025-01-01",
+            "receiptNumber": "RCP-0312"
+          }
+        }
+      ]
+    },
+    {
+      "id": "CLT-003",
+      "name": "Amit Verma",
+      "email": "amit.verma@example.com",
+      "phone": "9988776655",
+      "address": {
+        "line1": "7, Civil Lines",
+        "city": "Jaipur",
+        "state": "Rajasthan",
+        "zip": "302006"
+      },
+      "policies": [
+        {
+          "policyId": "POL-2023-010",
+          "policyNumber": "LIF-RJ-2023-201",
+          "type": "Life",
+          "carrier": "LIC of India",
+          "effectiveDate": "2023-04-01",
+          "expiryDate": "2033-04-01",
+          "premium": 36000,
+          "status": "Active",
+          "paymentInfo": {
+            "mode": "Annual",
+            "amountPaid": 36000,
+            "lastPaymentDate": "2025-04-01",
+            "receiptNumber": "RCP-0401"
+          }
+        },
+        {
+          "policyId": "POL-2024-011",
+          "policyNumber": "HLT-RJ-2024-099",
+          "type": "Health",
+          "carrier": "Niva Bupa",
+          "effectiveDate": "2024-05-01",
+          "expiryDate": "2025-05-01",
+          "premium": 15000,
+          "status": "Expired",
+          "paymentInfo": {
+            "mode": "Annual",
+            "amountPaid": 15000,
+            "lastPaymentDate": "2024-05-01",
+            "receiptNumber": "RCP-0422"
+          }
+        },
+        {
+          "policyId": "POL-2024-012",
+          "policyNumber": "AUT-RJ-2024-330",
+          "type": "Auto",
+          "carrier": "ICICI Lombard",
+          "effectiveDate": "2025-06-01",
+          "expiryDate": "2026-06-01",
+          "premium": 12500,
+          "status": "Expired",
+          "paymentInfo": {
+            "mode": "Annual",
+            "amountPaid": 12500,
+            "lastPaymentDate": "2025-06-01",
+            "receiptNumber": "RCP-0510"
+          }
+        }
+      ]
+    },
+    {
+      "id": "CLT-004",
+      "name": "Sunita Patel",
+      "email": "sunita.patel@example.com",
+      "phone": "9800012345",
+      "address": {
+        "line1": "23, Patel Nagar, Sector 5",
+        "city": "Ahmedabad",
+        "state": "Gujarat",
+        "zip": "380009"
+      },
+      "policies": [
+        {
+          "policyId": "POL-2025-020",
+          "policyNumber": "AUT-GJ-2025-110",
+          "type": "Auto",
+          "carrier": "Oriental Insurance",
+          "effectiveDate": "2025-01-15",
+          "expiryDate": "2026-07-15",
+          "premium": 21000,
+          "status": "Expiring Soon",
+          "paymentInfo": {
+            "mode": "Semi-Annual",
+            "amountPaid": 10500,
+            "lastPaymentDate": "2025-01-15",
+            "receiptNumber": "RCP-0601"
+          }
+        },
+        {
+          "policyId": "POL-2025-021",
+          "policyNumber": "HOM-GJ-2025-045",
+          "type": "Home",
+          "carrier": "Tata AIG",
+          "effectiveDate": "2025-03-01",
+          "expiryDate": "2028-03-01",
+          "premium": 13500,
+          "status": "Active",
+          "paymentInfo": {
+            "mode": "Annual",
+            "amountPaid": 13500,
+            "lastPaymentDate": "2025-03-01",
+            "receiptNumber": "RCP-0655"
+          }
+        },
+        {
+          "policyId": "POL-2024-022",
+          "policyNumber": "TRV-GJ-2024-007",
+          "type": "Travel",
+          "carrier": "Bajaj Allianz",
+          "effectiveDate": "2024-11-01",
+          "expiryDate": "2025-11-01",
+          "premium": 4800,
+          "status": "Expired",
+          "paymentInfo": {
+            "mode": "Annual",
+            "amountPaid": 4800,
+            "lastPaymentDate": "2024-11-01",
+            "receiptNumber": "RCP-0699"
+          }
+        }
+      ]
+    },
+    {
+      "id": "CLT-005",
+      "name": "Deepak Gupta",
+      "email": "deepak.gupta@example.com",
+      "phone": "9711223344",
+      "address": {
+        "line1": "88, Connaught Place",
+        "city": "New Delhi",
+        "state": "Delhi",
+        "zip": "110001"
+      },
+      "policies": [
+        {
+          "policyId": "POL-2025-030",
+          "policyNumber": "COM-DL-2025-500",
+          "type": "Commercial",
+          "carrier": "United India Insurance",
+          "effectiveDate": "2025-04-01",
+          "expiryDate": "2027-04-01",
+          "premium": 78000,
+          "status": "Active",
+          "paymentInfo": {
+            "mode": "Quarterly",
+            "amountPaid": 19500,
+            "lastPaymentDate": "2025-04-01",
+            "receiptNumber": "RCP-0780"
+          }
+        },
+        {
+          "policyId": "POL-2025-031",
+          "policyNumber": "LIF-DL-2025-810",
+          "type": "Life",
+          "carrier": "Max Life Insurance",
+          "effectiveDate": "2025-02-01",
+          "expiryDate": "2045-02-01",
+          "premium": 55000,
+          "status": "Active",
+          "paymentInfo": {
+            "mode": "Annual",
+            "amountPaid": 55000,
+            "lastPaymentDate": "2025-02-01",
+            "receiptNumber": "RCP-0821"
+          }
+        }
+      ]
+    },
+    {
+      "id": "CLT-006",
+      "name": "Neha Joshi",
+      "email": "neha.joshi@example.com",
+      "phone": "9555600112",
+      "address": {
+        "line1": "14, MG Road",
+        "city": "Pune",
+        "state": "Maharashtra",
+        "zip": "411001"
+      },
+      "policies": [
+        {
+          "policyId": "POL-2025-040",
+          "policyNumber": "HLT-MH-2025-220",
+          "type": "Health",
+          "carrier": "Care Health Insurance",
+          "effectiveDate": "2025-06-01",
+          "expiryDate": "2027-06-01",
+          "premium": 19500,
+          "status": "Active",
+          "paymentInfo": {
+            "mode": "Annual",
+            "amountPaid": 19500,
+            "lastPaymentDate": "2025-06-01",
+            "receiptNumber": "RCP-0900"
+          }
+        },
+        {
+          "policyId": "POL-2025-041",
+          "policyNumber": "AUT-MH-2025-315",
+          "type": "Auto",
+          "carrier": "Reliance General",
+          "effectiveDate": "2025-05-10",
+          "expiryDate": "2026-05-10",
+          "premium": 14200,
+          "status": "Expired",
+          "paymentInfo": {
+            "mode": "Annual",
+            "amountPaid": 14200,
+            "lastPaymentDate": "2025-05-10",
+            "receiptNumber": "RCP-0915"
+          }
+        }
+      ]
+    }
+  ]
+}
